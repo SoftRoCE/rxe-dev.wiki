@@ -1,6 +1,6 @@
 **Test types and their tested status:**
 
-Test type | Tested|	Descrption
+Test type | Covered |	Descrption
 --- | --- | ---
 RDMA |	V |	RDMA Traffic
 RDMACM	|V	|RDMACM Traffic
