@@ -1,4 +1,4 @@
-### To validate the RXE is working need to do the following steps:
+### To validate that RXE is working need to do the following steps:
 
 #### Validate that kernel modules are loaded using lsmod:
 1- Check that RXE drive is loaded:
