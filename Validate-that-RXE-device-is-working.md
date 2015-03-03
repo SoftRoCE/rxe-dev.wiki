@@ -1,6 +1,6 @@
-# Validate that RXE device is working
+### To validate the RXE driver is working need to do the following steps:
 
-### Validate that kernel modules are loaded using lsmod:
+#### Validate that kernel modules are loaded using lsmod:
 1- Check that RXE drive is loaded:
 
     # lsmod | grep rxe
@@ -14,7 +14,7 @@
 
 * If the RXE driver is not loaded use rxe_cfg script that comes with librxe (userspace library) to load it.
 
-### Validate that userspace applications are working:
+#### Validate that userspace applications are working:
 
 1- Check that RXE devices are available using ibv_devices (included in libibvers-utils):
 
@@ -44,7 +44,7 @@
 			port_lmc:		0x00
 			link_layer:		Ethernet
 
-### Validate that traffic over RXE device is working:
+#### Validate that traffic over RXE device is working:
 
 Send traffic using ibv_*_pingpong tests (included in libibverbs-utils):
 
