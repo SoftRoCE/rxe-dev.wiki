@@ -9,7 +9,7 @@ Kernel Space Driver
 - Active Branch: `master-next`
 
 User Space Library
-- Github: [https://github.com/SoftRoCE/librxe-dev.git](https://github.com/SoftRoCE/librxe-dev.git) (this repository)
+- Github: [https://github.com/SoftRoCE/librxe-dev.git](https://github.com/SoftRoCE/librxe-dev.git)
 - Current Version: `librxe-1.0.0`
 
 ## Build Instructions
