@@ -27,6 +27,7 @@ User Space Library
     0. `make –j 32`
     0. `make modules_install`
     0. `make install`
+    0. `make headers_install INSTALL_HDR_PATH=/usr`
 0. Verify that the new kernel entry is added (e.g. to grub); if not, need to add it manually.
 0. Boot with new kernel.
  
