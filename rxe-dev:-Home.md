@@ -18,6 +18,7 @@ User Space Library
 
 0. Clone kernel git:
     0. `git clone https://github.com/SoftRoCE/rxe-dev.git`
+    0. Checkout branch 'rxe_submission_v7'
 0. Compile kernel:
     0. Enter the source directory `cd rxe-dev`
     0. `cp /boot/config-$(uname –r) .config`
