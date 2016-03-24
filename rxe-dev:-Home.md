@@ -23,7 +23,8 @@ User Space Library
     0. Enter the source directory `cd rxe-dev`
     0. `cp /boot/config-$(uname –r) .config`
     0. `make menuconfig`
-        0. Need to enable “Software RDMA over Ethernet (RoCE) driver” in category "Device Drivers -> Infiniband"
+        0. Need to enable `CONFIG_STAGING_RDMA`
+        0. Need to enable `CONFIG_INFINIBAND_RXE`
         0. Need to enable `CONFIG_INFINIBAND_ADDR_TRANS=y` and `CONFIG_INFINIBAND_ADDR_TRANS_CONFIGFS=y` in new config file `.config`
     0. `make –j 32`
     0. `make modules_install`
