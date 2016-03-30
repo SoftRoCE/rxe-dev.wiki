@@ -6,7 +6,7 @@ This repository contains a full kernel source tree, with the RoCE driver code lo
 
 Kernel Space Driver
 - Github: [https://github.com/SoftRoCE/rxe-dev.git](https://github.com/SoftRoCE/rxe-dev.git) (this repository)
-- Active Branch: `rxe_submission_v7`
+- Active Branch: `rxe_submission_v8`
 
 User Space Library
 - Github: [https://github.com/SoftRoCE/librxe-dev.git](https://github.com/SoftRoCE/librxe-dev.git)
