@@ -6,7 +6,7 @@ This repository contains a full kernel source tree, with the RoCE driver code lo
 
 Kernel Space Driver
 - Github: [https://github.com/SoftRoCE/rxe-dev.git](https://github.com/SoftRoCE/rxe-dev.git) (this repository)
-- Active Branch: `rxe_submission_v13`
+- Active Branch: `rxe_submission_v18`
 
 User Space Library
 - Github: [https://github.com/SoftRoCE/librxe-dev.git](https://github.com/SoftRoCE/librxe-dev.git)
@@ -18,12 +18,12 @@ User Space Library
 
 0. Clone kernel git:
     0. `git clone https://github.com/SoftRoCE/rxe-dev.git`
-    0. Checkout branch 'rxe_submission_v13'
+    0. Checkout branch 'rxe_submission_v18'
 0. Compile kernel:
     0. Enter the source directory `cd rxe-dev`
     0. `cp /boot/config-$(uname –r) .config`
     0. `make menuconfig`
-        0. Need to enable `CONFIG_INFINIBAND_RXE`
+        0. Need to enable `CONFIG_RDMA_RXE`
         0. Need to enable `CONFIG_INFINIBAND_ADDR_TRANS=y` and `CONFIG_INFINIBAND_ADDR_TRANS_CONFIGFS=y` in new config file `.config`
     0. `make –j 32`
     0. `make modules_install`
