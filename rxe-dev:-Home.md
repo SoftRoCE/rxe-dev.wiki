@@ -1,6 +1,6 @@
 # Soft RDMA over Ethernet (RoCE) Driver
 
-This repository contains a full kernel source tree, with the RoCE driver code located in the directory `drivers/staging/rdma/rxe`.
+This repository contains a full kernel source tree, with the RoCE driver code located in the directory `drivers/infiniband/hw/rxe`.
 
 ## Source
 
