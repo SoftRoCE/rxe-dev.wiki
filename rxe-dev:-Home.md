@@ -43,6 +43,7 @@ User Space Library
     0. `librdmacm`
     0. `librdmacm-devel`
     0. `librdmacm-utils`
+    ( For ubuntu  libibverbs-dev libswitch-perl rdmacm-utils ibverbs-utils )
 0. Compile and install user space library `librxe`:
     0. `git clone https://github.com/SoftRoCE/librxe-dev.git`
     0. `cd librxe-dev`
