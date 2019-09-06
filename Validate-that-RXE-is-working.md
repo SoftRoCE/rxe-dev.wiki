@@ -5,7 +5,7 @@
 
     # lsmod | grep rxe
     rdma_rxe              114688  2 
-    ib_core               114688  13     rdma_cm,ib_cm,ib_sa,iw_cm,mlx4_ib,mlx5_ib,ib_mad,rdma_rxe,ib_ucm,ib_umad,ib_uverbs,rdma_ucm,ib_ipoib
+    ib_core               114688  13 rdma_cm,ib_cm,ib_sa,iw_cm,mlx4_ib,mlx5_ib,ib_mad,rdma_rxe,ib_ucm,ib_umad,ib_uverbs,rdma_ucm,ib_ipoib
     ip6_udp_tunnel        16384   2 vxlan,rdma_rxe
     udp_tunnel            16384   2 vxlan,rdma_rxe
 
